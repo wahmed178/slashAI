@@ -1,61 +1,61 @@
 {
-  "updated": "2026-11-28T15:56:33.701Z",
+  "updated": "2026-11-29T15:59:06.019Z",
   "articles": [
     {
-      "title": "Farewell",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
       "source": "HackerNews",
-      "score": 606,
+      "score": 413,
+      "publishedAt": "2026-11-29"
+    },
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "source": "HackerNews",
+      "score": 351,
+      "publishedAt": "2026-11-29"
+    },
+    {
+      "title": "Google account banned due to Gemini usage",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "source": "HackerNews",
+      "score": 275,
+      "publishedAt": "2026-11-29"
+    },
+    {
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "source": "HackerNews",
+      "score": 166,
+      "publishedAt": "2026-11-29"
+    },
+    {
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "source": "HackerNews",
+      "score": 114,
+      "publishedAt": "2026-11-29"
+    },
+    {
+      "title": "Disk Utility needs loving care and attention",
+      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+      "source": "HackerNews",
+      "score": 87,
       "publishedAt": "2026-11-28"
     },
     {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
       "source": "HackerNews",
-      "score": 473,
-      "publishedAt": "2026-11-28"
+      "score": 85,
+      "publishedAt": "2026-11-29"
     },
     {
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "title": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
       "source": "HackerNews",
-      "score": 339,
-      "publishedAt": "2026-11-28"
-    },
-    {
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "source": "HackerNews",
-      "score": 266,
-      "publishedAt": "2026-11-28"
-    },
-    {
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-      "source": "HackerNews",
-      "score": 225,
-      "publishedAt": "2026-11-24"
-    },
-    {
-      "title": "Diablo II",
-      "url": "https://www.filfre.net/2026/11/diablo-ii/",
-      "source": "HackerNews",
-      "score": 105,
-      "publishedAt": "2026-11-28"
-    },
-    {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "source": "HackerNews",
-      "score": 92,
-      "publishedAt": "2026-11-28"
-    },
-    {
-      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-      "url": "https://scriptor-pro.github.io/luciole-mono/",
-      "source": "HackerNews",
-      "score": 74,
-      "publishedAt": "2026-11-28"
+      "score": 72,
+      "publishedAt": "2026-11-29"
     }
   ]
 }
