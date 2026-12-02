@@ -1,61 +1,61 @@
 {
-  "updated": "2026-11-30T19:55:04.643Z",
+  "updated": "2026-12-02T03:55:05.587Z",
   "articles": [
     {
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "url": "https://github.com/QuixiAI/nvdriver",
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
       "source": "HackerNews",
-      "score": 627,
+      "score": 1296,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source": "HackerNews",
+      "score": 1122,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "source": "HackerNews",
+      "score": 490,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "source": "HackerNews",
+      "score": 422,
       "publishedAt": "2026-11-30"
     },
     {
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev/",
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
       "source": "HackerNews",
-      "score": 411,
-      "publishedAt": "2026-11-30"
+      "score": 259,
+      "publishedAt": "2026-12-01"
     },
     {
-      "title": "Roc version 0.1.0, eight years in the making",
-      "url": "https://rtfeldman.com/roc-0.1.0",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
       "source": "HackerNews",
-      "score": 368,
-      "publishedAt": "2026-11-30"
+      "score": 180,
+      "publishedAt": "2026-12-01"
     },
     {
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
       "source": "HackerNews",
-      "score": 173,
-      "publishedAt": "2026-11-30"
+      "score": 121,
+      "publishedAt": "2026-12-01"
     },
     {
-      "title": "We Must Pace the Frontier, Part 2",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
       "source": "HackerNews",
-      "score": 158,
-      "publishedAt": "2026-11-30"
-    },
-    {
-      "title": "A 5090 has more transistors than existed on the planet in 1968",
-      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-      "source": "HackerNews",
-      "score": 155,
-      "publishedAt": "2026-11-30"
-    },
-    {
-      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-      "source": "HackerNews",
-      "score": 96,
-      "publishedAt": "2026-11-30"
-    },
-    {
-      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-      "source": "HackerNews",
-      "score": 60,
-      "publishedAt": "2026-11-30"
+      "score": 85,
+      "publishedAt": "2026-12-02"
     }
   ]
 }
