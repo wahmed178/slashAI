@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-02T03:55:05.587Z",
+  "updated": "2026-12-03T08:38:09.644Z",
   "articles": [
     {
-      "title": "Warren Buffett has died",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "source": "HackerNews",
-      "score": 1296,
-      "publishedAt": "2026-12-01"
+      "score": 2157,
+      "publishedAt": "2026-12-02"
     },
     {
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
       "source": "HackerNews",
-      "score": 1122,
-      "publishedAt": "2026-12-01"
+      "score": 845,
+      "publishedAt": "2026-12-02"
     },
     {
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "url": "https://astral.sh/blog/ty-1.0",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "source": "HackerNews",
-      "score": 490,
-      "publishedAt": "2026-12-01"
+      "score": 738,
+      "publishedAt": "2026-12-02"
     },
     {
-      "title": "Advent of Code 2026",
-      "url": "https://adventofcode.com/",
+      "title": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
       "source": "HackerNews",
-      "score": 422,
+      "score": 480,
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "source": "HackerNews",
+      "score": 443,
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "source": "HackerNews",
+      "score": 289,
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "title": "The E-ink Computing Challenge",
+      "url": "https://riddle.press/the-e-ink-computing-challenge/",
+      "source": "HackerNews",
+      "score": 147,
       "publishedAt": "2026-11-30"
     },
     {
-      "title": "ATProto's private data protocol is now in beta",
-      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
       "source": "HackerNews",
-      "score": 259,
-      "publishedAt": "2026-12-01"
-    },
-    {
-      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-      "source": "HackerNews",
-      "score": 180,
-      "publishedAt": "2026-12-01"
-    },
-    {
-      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "source": "HackerNews",
-      "score": 121,
-      "publishedAt": "2026-12-01"
-    },
-    {
-      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-      "source": "HackerNews",
-      "score": 85,
-      "publishedAt": "2026-12-02"
+      "score": 125,
+      "publishedAt": "2026-12-03"
     }
   ]
 }
