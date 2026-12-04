@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-03T08:38:09.644Z",
+  "updated": "2026-12-04T15:38:31.626Z",
   "articles": [
     {
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
       "source": "HackerNews",
-      "score": 2157,
-      "publishedAt": "2026-12-02"
+      "score": 401,
+      "publishedAt": "2026-12-04"
     },
     {
-      "title": "What to Make of the NSA Advisory",
-      "url": "https://words.filippo.io/nsa-advisory/",
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
       "source": "HackerNews",
-      "score": 845,
-      "publishedAt": "2026-12-02"
+      "score": 281,
+      "publishedAt": "2026-12-04"
     },
     {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
       "source": "HackerNews",
-      "score": 738,
-      "publishedAt": "2026-12-02"
+      "score": 251,
+      "publishedAt": "2026-12-04"
     },
     {
-      "title": "The end of freelance web development",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
       "source": "HackerNews",
-      "score": 480,
-      "publishedAt": "2026-12-02"
+      "score": 224,
+      "publishedAt": "2026-12-04"
     },
     {
-      "title": "Nvidia partners with SpaceX to launch datacenters into space",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
       "source": "HackerNews",
-      "score": 443,
-      "publishedAt": "2026-12-02"
+      "score": 186,
+      "publishedAt": "2026-12-04"
     },
     {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
       "source": "HackerNews",
-      "score": 289,
-      "publishedAt": "2026-12-03"
+      "score": 168,
+      "publishedAt": "2026-12-04"
     },
     {
-      "title": "The E-ink Computing Challenge",
-      "url": "https://riddle.press/the-e-ink-computing-challenge/",
+      "title": "Got PQC?",
+      "url": "https://www.gotpqc.com",
       "source": "HackerNews",
-      "score": 147,
-      "publishedAt": "2026-11-30"
+      "score": 113,
+      "publishedAt": "2026-12-04"
     },
     {
-      "title": "Agent harnesses need their eBPF",
-      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+      "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
       "source": "HackerNews",
-      "score": 125,
-      "publishedAt": "2026-12-03"
+      "score": 73,
+      "publishedAt": "2026-12-04"
     }
   ]
 }
