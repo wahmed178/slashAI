@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-04T15:38:31.626Z",
+  "updated": "2026-12-05T16:04:40.787Z",
   "articles": [
     {
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
       "source": "HackerNews",
-      "score": 401,
+      "score": 960,
       "publishedAt": "2026-12-04"
     },
     {
-      "title": "Avoiding embarrassment is getting expensive",
-      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
       "source": "HackerNews",
-      "score": 281,
-      "publishedAt": "2026-12-04"
+      "score": 742,
+      "publishedAt": "2026-12-05"
     },
     {
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "title": "Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
       "source": "HackerNews",
-      "score": 251,
-      "publishedAt": "2026-12-04"
+      "score": 664,
+      "publishedAt": "2026-12-05"
     },
     {
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
       "source": "HackerNews",
-      "score": 224,
-      "publishedAt": "2026-12-04"
+      "score": 527,
+      "publishedAt": "2026-12-05"
     },
     {
-      "title": "An OS with no threads: The Actor Model",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
       "source": "HackerNews",
-      "score": 186,
-      "publishedAt": "2026-12-04"
+      "score": 371,
+      "publishedAt": "2026-12-05"
     },
     {
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "url": "https://bspicesim.com/",
+      "source": "HackerNews",
+      "score": 192,
+      "publishedAt": "2026-12-05"
+    },
+    {
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
       "source": "HackerNews",
       "score": 168,
-      "publishedAt": "2026-12-04"
+      "publishedAt": "2026-12-05"
     },
     {
-      "title": "Got PQC?",
-      "url": "https://www.gotpqc.com",
+      "title": "Website where an animated cat generates your password",
+      "url": "https://www.catpassword.com",
       "source": "HackerNews",
-      "score": 113,
-      "publishedAt": "2026-12-04"
-    },
-    {
-      "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
-      "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
-      "source": "HackerNews",
-      "score": 73,
-      "publishedAt": "2026-12-04"
+      "score": 78,
+      "publishedAt": "2026-12-05"
     }
   ]
 }
