@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-05T16:04:40.787Z",
+  "updated": "2026-12-06T16:06:56.027Z",
   "articles": [
     {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
       "source": "HackerNews",
-      "score": 960,
-      "publishedAt": "2026-12-04"
+      "score": 330,
+      "publishedAt": "2026-12-06"
     },
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
       "source": "HackerNews",
-      "score": 742,
-      "publishedAt": "2026-12-05"
+      "score": 318,
+      "publishedAt": "2026-12-06"
     },
     {
-      "title": "Attention Costs $100k",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
       "source": "HackerNews",
-      "score": 664,
-      "publishedAt": "2026-12-05"
+      "score": 308,
+      "publishedAt": "2026-12-01"
     },
     {
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
       "source": "HackerNews",
-      "score": 527,
-      "publishedAt": "2026-12-05"
+      "score": 222,
+      "publishedAt": "2026-12-06"
     },
     {
-      "title": "California to require businesses to provide customers with human support",
-      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
       "source": "HackerNews",
-      "score": 371,
-      "publishedAt": "2026-12-05"
+      "score": 210,
+      "publishedAt": "2026-12-06"
     },
     {
-      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-      "url": "https://bspicesim.com/",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "source": "HackerNews",
-      "score": 192,
-      "publishedAt": "2026-12-05"
+      "score": 178,
+      "publishedAt": "2026-12-06"
     },
     {
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "title": "How Hot Are Mitochondria?",
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
       "source": "HackerNews",
-      "score": 168,
-      "publishedAt": "2026-12-05"
+      "score": 152,
+      "publishedAt": "2026-12-01"
     },
     {
-      "title": "Website where an animated cat generates your password",
-      "url": "https://www.catpassword.com",
+      "title": "Minisign 2 Is Here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
       "source": "HackerNews",
-      "score": 78,
-      "publishedAt": "2026-12-05"
+      "score": 149,
+      "publishedAt": "2026-12-06"
     }
   ]
 }
