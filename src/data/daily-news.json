@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-06T16:06:56.027Z",
+  "updated": "2026-12-07T20:28:31.143Z",
   "articles": [
     {
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
       "source": "HackerNews",
-      "score": 330,
-      "publishedAt": "2026-12-06"
+      "score": 478,
+      "publishedAt": "2026-12-07"
     },
     {
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
       "source": "HackerNews",
-      "score": 318,
-      "publishedAt": "2026-12-06"
+      "score": 214,
+      "publishedAt": "2026-12-07"
     },
     {
-      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "url": "https://www.int08h.com/post/p-256-obituary/",
       "source": "HackerNews",
-      "score": 308,
-      "publishedAt": "2026-12-01"
+      "score": 161,
+      "publishedAt": "2026-12-07"
     },
     {
-      "title": "Local models are good enough now",
-      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "title": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
       "source": "HackerNews",
-      "score": 222,
-      "publishedAt": "2026-12-06"
+      "score": 138,
+      "publishedAt": "2026-12-07"
     },
     {
-      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
       "source": "HackerNews",
-      "score": 210,
-      "publishedAt": "2026-12-06"
+      "score": 132,
+      "publishedAt": "2026-12-07"
     },
     {
-      "title": "LLM UI Smells and How to Avoid Them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+      "url": "https://arxiv.org/abs/2612.07426",
       "source": "HackerNews",
-      "score": 178,
-      "publishedAt": "2026-12-06"
+      "score": 126,
+      "publishedAt": "2026-12-07"
     },
     {
-      "title": "How Hot Are Mitochondria?",
-      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "HackerNews",
-      "score": 152,
-      "publishedAt": "2026-12-01"
+      "score": 125,
+      "publishedAt": "2026-12-07"
     },
     {
-      "title": "Minisign 2 Is Here",
-      "url": "https://00f.net/2026/12/04/minisign2/",
+      "title": "Xbox CLI",
+      "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
       "source": "HackerNews",
-      "score": 149,
-      "publishedAt": "2026-12-06"
+      "score": 63,
+      "publishedAt": "2026-12-03"
     }
   ]
 }
