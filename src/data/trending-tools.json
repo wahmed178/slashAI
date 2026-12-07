@@ -1,83 +1,83 @@
 {
-  "updated": "2026-11-30",
-  "week": "2026-W48",
+  "updated": "2026-12-07",
+  "week": "2026-W49",
   "items": [
     {
-      "name": "Stackpulse",
-      "url": "https://www.producthunt.com/products/stackpulse-2",
-      "description": "Status of GitHub, AWS, Stripe and 9,700 more in one place Discussion | Link",
+      "name": "Ante",
+      "url": "https://www.producthunt.com/products/ante-3",
+      "description": "The knowledge base for the AI era Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "AEOsome",
-      "url": "https://www.producthunt.com/products/aeosome",
-      "description": "Helps stores get their products recommended by AI Discussion | Link",
+      "name": "Verduni",
+      "url": "https://www.producthunt.com/products/verduni",
+      "description": "Language learning, Tap-to-translate PDF & eBook reader Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Velocity CMS",
-      "url": "https://www.producthunt.com/products/velocity-cms",
-      "description": "Open source CMS for Astro with on-page editing and a CRM Discussion | Link",
+      "name": "Featurebase",
+      "url": "https://www.producthunt.com/products/featurebase",
+      "description": "All your customer-facing tools in one place Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "fastn",
-      "url": "https://www.producthunt.com/products/fastn-ai",
-      "description": "AI agents build integrations your customers can customize Discussion | Link",
+      "name": "Gemini 4 Live & Live Translate",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "description": "Faster live voice AI and speech translation in 70+ languages Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "DeskFit",
-      "url": "https://www.producthunt.com/products/deskfit",
-      "description": "Your AI movement alarm and accountability app Discussion | Link",
+      "name": "Cruise",
+      "url": "https://www.producthunt.com/products/cruise-2",
+      "description": "Open-source software factory: from ticket to reviewed PR Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Episode",
-      "url": "https://www.producthunt.com/products/episode-2",
-      "description": "Import Claude or Figma pages and A/B test them live Discussion | Link",
+      "name": "Motn 2.0",
+      "url": "https://www.producthunt.com/products/motn-ai",
+      "description": "Make video ads in Claude & ChatGPT, edit them on a canvas Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "MAI Cyber 2 Flash",
-      "url": "https://www.producthunt.com/products/mai-image-2-3",
-      "description": "Microsoft’s low-cost security AI with a 1M-token context Discussion | Link",
+      "name": "egomemo",
+      "url": "https://www.producthunt.com/products/egomemo",
+      "description": "A Mac notes app that keeps your references in view Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "AdCtrl",
-      "url": "https://www.producthunt.com/products/adctrl",
-      "description": "The ad agency inside your AI. Discussion | Link",
+      "name": "OpenBase by Afterfault",
+      "url": "https://www.producthunt.com/products/openbase-by-afterfault",
+      "description": "Browser infrastructure for AI agents Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Mason – A lightweight Postgres read-replica, built on column",
-      "url": "https://masondata.ai/",
-      "description": "111 points on Hacker News",
+      "name": "StudyBolt – Every AI study tool combined into one platform",
+      "url": "https://studybolt.ai/",
+      "description": "103 points on Hacker News",
       "source": "HackerNews",
       "category": "AI Tools",
       "badge": "Free"
     },
     {
-      "name": "bouncemarket – a live prediction market game for a bouncing",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "description": "429 points on Hacker News",
+      "name": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "description": "99 points on Hacker News",
       "source": "HackerNews",
       "category": "AI Tools",
       "badge": "Free"
