@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-07T20:28:31.143Z",
+  "updated": "2026-12-08T19:16:33.787Z",
   "articles": [
     {
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
       "source": "HackerNews",
-      "score": 478,
-      "publishedAt": "2026-12-07"
+      "score": 689,
+      "publishedAt": "2026-12-08"
     },
     {
-      "title": "They are vibecoding in the field",
-      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "source": "HackerNews",
-      "score": 214,
-      "publishedAt": "2026-12-07"
+      "score": 421,
+      "publishedAt": "2026-12-08"
     },
     {
-      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "HackerNews",
-      "score": 161,
-      "publishedAt": "2026-12-07"
+      "score": 379,
+      "publishedAt": "2026-12-08"
     },
     {
-      "title": "GitHub needs collective moderation primitives",
-      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
       "source": "HackerNews",
-      "score": 138,
-      "publishedAt": "2026-12-07"
+      "score": 322,
+      "publishedAt": "2026-12-08"
     },
     {
-      "title": "Small acts of kindness matter more than you think (2023)",
-      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
       "source": "HackerNews",
-      "score": 132,
-      "publishedAt": "2026-12-07"
+      "score": 267,
+      "publishedAt": "2026-12-08"
     },
     {
-      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-      "url": "https://arxiv.org/abs/2612.07426",
+      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
       "source": "HackerNews",
-      "score": 126,
-      "publishedAt": "2026-12-07"
+      "score": 218,
+      "publishedAt": "2026-12-08"
     },
     {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "title": "Updates to R2 Pricing in 2027",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
       "source": "HackerNews",
-      "score": 125,
-      "publishedAt": "2026-12-07"
+      "score": 149,
+      "publishedAt": "2026-12-08"
     },
     {
-      "title": "Xbox CLI",
-      "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
+      "title": "State of AI 2026 by OpenRouter",
+      "url": "https://openrouter.ai/state-of-ai/2026",
       "source": "HackerNews",
-      "score": 63,
-      "publishedAt": "2026-12-03"
+      "score": 101,
+      "publishedAt": "2026-12-08"
     }
   ]
 }
