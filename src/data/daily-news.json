@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-08T19:16:33.787Z",
+  "updated": "2026-12-09T21:59:12.930Z",
   "articles": [
     {
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
       "source": "HackerNews",
-      "score": 689,
-      "publishedAt": "2026-12-08"
+      "score": 463,
+      "publishedAt": "2026-12-09"
     },
     {
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
       "source": "HackerNews",
-      "score": 421,
-      "publishedAt": "2026-12-08"
+      "score": 425,
+      "publishedAt": "2026-12-09"
     },
     {
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
       "source": "HackerNews",
-      "score": 379,
-      "publishedAt": "2026-12-08"
+      "score": 292,
+      "publishedAt": "2026-12-09"
     },
     {
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
       "source": "HackerNews",
-      "score": 322,
-      "publishedAt": "2026-12-08"
+      "score": 253,
+      "publishedAt": "2026-12-09"
     },
     {
-      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
       "source": "HackerNews",
-      "score": 267,
-      "publishedAt": "2026-12-08"
+      "score": 200,
+      "publishedAt": "2026-12-09"
     },
     {
-      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
-      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "title": "Proofs for Free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
       "source": "HackerNews",
-      "score": 218,
-      "publishedAt": "2026-12-08"
+      "score": 117,
+      "publishedAt": "2026-12-09"
     },
     {
-      "title": "Updates to R2 Pricing in 2027",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
       "source": "HackerNews",
-      "score": 149,
-      "publishedAt": "2026-12-08"
+      "score": 69,
+      "publishedAt": "2026-12-09"
     },
     {
-      "title": "State of AI 2026 by OpenRouter",
-      "url": "https://openrouter.ai/state-of-ai/2026",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
       "source": "HackerNews",
-      "score": 101,
-      "publishedAt": "2026-12-08"
+      "score": 57,
+      "publishedAt": "2026-12-09"
     }
   ]
 }
