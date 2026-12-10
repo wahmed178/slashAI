@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-09T21:59:12.930Z",
+  "updated": "2026-12-10T23:43:33.719Z",
   "articles": [
     {
-      "title": "The internet needs new locks. Don't let NSA pick them",
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
       "source": "HackerNews",
-      "score": 463,
-      "publishedAt": "2026-12-09"
+      "score": 612,
+      "publishedAt": "2026-12-10"
     },
     {
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "url": "https://weightspacelabs.ai/theta/",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
       "source": "HackerNews",
-      "score": 425,
-      "publishedAt": "2026-12-09"
+      "score": 375,
+      "publishedAt": "2026-12-10"
     },
     {
-      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
       "source": "HackerNews",
-      "score": 292,
-      "publishedAt": "2026-12-09"
+      "score": 313,
+      "publishedAt": "2026-12-10"
     },
     {
-      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "title": "Attention really is all you need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
       "source": "HackerNews",
-      "score": 253,
-      "publishedAt": "2026-12-09"
+      "score": 232,
+      "publishedAt": "2026-12-10"
     },
     {
-      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "title": "Evangelion UI",
+      "url": "https://www.ff.bio/ui/evangelion",
       "source": "HackerNews",
-      "score": 200,
-      "publishedAt": "2026-12-09"
+      "score": 152,
+      "publishedAt": "2026-12-10"
     },
     {
-      "title": "Proofs for Free",
-      "url": "https://elm-lang.org/news/proofs-for-free",
+      "title": "Visualizing code helps a lot",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
       "source": "HackerNews",
-      "score": 117,
-      "publishedAt": "2026-12-09"
+      "score": 102,
+      "publishedAt": "2026-12-10"
     },
     {
-      "title": "GPUI Has Its Own Repository",
-      "url": "https://zed.dev/blog/gpui-own-repository",
+      "title": "Bring back netbooks please",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
       "source": "HackerNews",
-      "score": 69,
-      "publishedAt": "2026-12-09"
+      "score": 89,
+      "publishedAt": "2026-12-10"
     },
     {
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "title": "MyTcl Is a Tcl/Tk IDE",
+      "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
       "source": "HackerNews",
-      "score": 57,
-      "publishedAt": "2026-12-09"
+      "score": 75,
+      "publishedAt": "2026-12-10"
     }
   ]
 }
