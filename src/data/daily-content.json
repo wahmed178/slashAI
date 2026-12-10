@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "quote": {
-    "text": "Where focus goes, energy flows.",
-    "author": "Tony Robbins"
+    "text": "The scariest monsters are the ones that lurk within our souls.",
+    "author": "Edgar Allan Poe"
   },
-  "advice": "The hardest things to say are usually the most important.",
+  "advice": "Try buying a coffee for the creator of a free public API, now and then.",
   "artwork": {
-    "title": "Plate with the Head of a Horned Devil, from the Suite of Late Wood-Block Prints",
+    "title": "Breton Bathers, from the Volpini Suite",
     "artist": "Paul Gauguin\nFrench, 1848-1903",
-    "imageId": "5c910349-cf25-b546-e32d-2b847d71ef0f"
+    "imageId": "a159347d-150d-9dbe-896b-5a5d0c71803f"
   }
 }
