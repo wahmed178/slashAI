@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-12T00:07:15.411Z",
+  "updated": "2026-12-12T22:53:50.059Z",
   "articles": [
     {
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
       "source": "HackerNews",
-      "score": 992,
-      "publishedAt": "2026-12-11"
+      "score": 687,
+      "publishedAt": "2026-12-12"
     },
     {
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "source": "HackerNews",
-      "score": 850,
-      "publishedAt": "2026-12-11"
+      "score": 422,
+      "publishedAt": "2026-12-12"
     },
     {
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
       "source": "HackerNews",
-      "score": 450,
-      "publishedAt": "2026-12-11"
+      "score": 238,
+      "publishedAt": "2026-12-12"
     },
     {
-      "title": "Jank is being renamed to ClojureNative",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
       "source": "HackerNews",
-      "score": 255,
-      "publishedAt": "2026-12-11"
+      "score": 225,
+      "publishedAt": "2026-12-12"
     },
     {
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
       "source": "HackerNews",
-      "score": 167,
-      "publishedAt": "2026-12-11"
+      "score": 116,
+      "publishedAt": "2026-12-12"
     },
     {
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
       "source": "HackerNews",
-      "score": 165,
-      "publishedAt": "2026-12-11"
+      "score": 112,
+      "publishedAt": "2026-12-12"
     },
     {
-      "title": "Portable Markdown – A PDF Alternative",
-      "url": "https://portablemarkdown.com",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
       "source": "HackerNews",
-      "score": 123,
-      "publishedAt": "2026-12-11"
+      "score": 100,
+      "publishedAt": "2026-12-12"
     },
     {
-      "title": "A kind thing more people should do",
-      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
       "source": "HackerNews",
-      "score": 51,
-      "publishedAt": "2026-12-11"
+      "score": 82,
+      "publishedAt": "2026-12-12"
     }
   ]
 }
