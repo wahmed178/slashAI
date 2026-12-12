@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-10T23:43:33.719Z",
+  "updated": "2026-12-12T00:07:15.411Z",
   "articles": [
     {
-      "title": "Qwen-SVG",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "source": "HackerNews",
-      "score": 612,
-      "publishedAt": "2026-12-10"
+      "score": 992,
+      "publishedAt": "2026-12-11"
     },
     {
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
       "source": "HackerNews",
-      "score": 375,
-      "publishedAt": "2026-12-10"
+      "score": 850,
+      "publishedAt": "2026-12-11"
     },
     {
-      "title": "GitLab pushes a prompt injection to every instance",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
       "source": "HackerNews",
-      "score": 313,
-      "publishedAt": "2026-12-10"
+      "score": 450,
+      "publishedAt": "2026-12-11"
     },
     {
-      "title": "Attention really is all you need",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
       "source": "HackerNews",
-      "score": 232,
-      "publishedAt": "2026-12-10"
+      "score": 255,
+      "publishedAt": "2026-12-11"
     },
     {
-      "title": "Evangelion UI",
-      "url": "https://www.ff.bio/ui/evangelion",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
       "source": "HackerNews",
-      "score": 152,
-      "publishedAt": "2026-12-10"
+      "score": 167,
+      "publishedAt": "2026-12-11"
     },
     {
-      "title": "Visualizing code helps a lot",
-      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
       "source": "HackerNews",
-      "score": 102,
-      "publishedAt": "2026-12-10"
+      "score": 165,
+      "publishedAt": "2026-12-11"
     },
     {
-      "title": "Bring back netbooks please",
-      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
       "source": "HackerNews",
-      "score": 89,
-      "publishedAt": "2026-12-10"
+      "score": 123,
+      "publishedAt": "2026-12-11"
     },
     {
-      "title": "MyTcl Is a Tcl/Tk IDE",
-      "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
+      "title": "A kind thing more people should do",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
       "source": "HackerNews",
-      "score": 75,
-      "publishedAt": "2026-12-10"
+      "score": 51,
+      "publishedAt": "2026-12-11"
     }
   ]
 }
