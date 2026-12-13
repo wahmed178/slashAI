@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-12T22:53:50.059Z",
+  "updated": "2026-12-13T22:32:37.426Z",
   "articles": [
     {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "title": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
       "source": "HackerNews",
-      "score": 687,
+      "score": 330,
+      "publishedAt": "2026-12-13"
+    },
+    {
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "source": "HackerNews",
+      "score": 266,
+      "publishedAt": "2026-12-13"
+    },
+    {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "HackerNews",
+      "score": 257,
       "publishedAt": "2026-12-12"
     },
     {
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
       "source": "HackerNews",
-      "score": 422,
-      "publishedAt": "2026-12-12"
+      "score": 247,
+      "publishedAt": "2026-12-13"
     },
     {
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
       "source": "HackerNews",
-      "score": 238,
-      "publishedAt": "2026-12-12"
+      "score": 213,
+      "publishedAt": "2026-12-13"
     },
     {
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
       "source": "HackerNews",
-      "score": 225,
-      "publishedAt": "2026-12-12"
+      "score": 154,
+      "publishedAt": "2026-12-10"
     },
     {
-      "title": "Critical security update in Home Assistant 2026.12.2",
-      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
       "source": "HackerNews",
-      "score": 116,
-      "publishedAt": "2026-12-12"
+      "score": 109,
+      "publishedAt": "2026-12-13"
     },
     {
-      "title": "I found re-used images in Alzheimer's papers",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "title": "Consider the Lobster (2004) [pdf]",
+      "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
       "source": "HackerNews",
-      "score": 112,
-      "publishedAt": "2026-12-12"
-    },
-    {
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-      "source": "HackerNews",
-      "score": 100,
-      "publishedAt": "2026-12-12"
-    },
-    {
-      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-      "source": "HackerNews",
-      "score": 82,
-      "publishedAt": "2026-12-12"
+      "score": 81,
+      "publishedAt": "2026-12-13"
     }
   ]
 }
