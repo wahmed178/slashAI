@@ -1,83 +1,99 @@
 {
-  "updated": "2026-12-07",
-  "week": "2026-W49",
+  "updated": "2026-12-14",
+  "week": "2026-W50",
   "items": [
     {
-      "name": "Ante",
-      "url": "https://www.producthunt.com/products/ante-3",
-      "description": "The knowledge base for the AI era Discussion | Link",
+      "name": "PixVerse V7",
+      "url": "https://www.producthunt.com/products/pixverse",
+      "description": "A flagship AI video model for fast, precise production Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Verduni",
-      "url": "https://www.producthunt.com/products/verduni",
-      "description": "Language learning, Tap-to-translate PDF & eBook reader Discussion | Link",
+      "name": "Oey! by VoiceTaking",
+      "url": "https://www.producthunt.com/products/voicetaking",
+      "description": "Meeting notes with AI buddies, plus a one-line journal Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Featurebase",
-      "url": "https://www.producthunt.com/products/featurebase",
-      "description": "All your customer-facing tools in one place Discussion | Link",
+      "name": "Lumier",
+      "url": "https://www.producthunt.com/products/lumier",
+      "description": "Agentic Video Studio to Create and Edit studio-quality video Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Gemini 4 Live & Live Translate",
-      "url": "https://www.producthunt.com/products/gemini-6",
-      "description": "Faster live voice AI and speech translation in 70+ languages Discussion | Link",
+      "name": "Instinct app",
+      "url": "https://www.producthunt.com/products/instinct-3",
+      "description": "Message-first personal AI agent, now with its own app Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Cruise",
-      "url": "https://www.producthunt.com/products/cruise-2",
-      "description": "Open-source software factory: from ticket to reviewed PR Discussion | Link",
+      "name": "Alrighty",
+      "url": "https://www.producthunt.com/products/alrighty",
+      "description": "A 10x better email experience Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Motn 2.0",
-      "url": "https://www.producthunt.com/products/motn-ai",
-      "description": "Make video ads in Claude & ChatGPT, edit them on a canvas Discussion | Link",
+      "name": "Arcjet",
+      "url": "https://www.producthunt.com/products/arcjet",
+      "description": "One set of rules for every AI agent your company runs Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "egomemo",
-      "url": "https://www.producthunt.com/products/egomemo",
-      "description": "A Mac notes app that keeps your references in view Discussion | Link",
+      "name": "Enio",
+      "url": "https://www.producthunt.com/products/enio",
+      "description": "A local AI agent that does things on your computer Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "OpenBase by Afterfault",
-      "url": "https://www.producthunt.com/products/openbase-by-afterfault",
-      "description": "Browser infrastructure for AI agents Discussion | Link",
+      "name": "own.page 2.0",
+      "url": "https://www.producthunt.com/products/own-page",
+      "description": "Paste one link. AI builds your bento link in bio Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "StudyBolt – Every AI study tool combined into one platform",
-      "url": "https://studybolt.ai/",
-      "description": "103 points on Hacker News",
+      "name": "A.I. may threaten vital tool for digital security, NSA fears",
+      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+      "description": "58 points on Hacker News",
       "source": "HackerNews",
       "category": "AI Tools",
       "badge": "Free"
     },
     {
-      "name": "Mid-conversation system instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "description": "99 points on Hacker News",
+      "name": "Hacker News Power Tools",
+      "url": "https://veeragoni.github.io/hackernews-powertools/",
+      "description": "41 points on Hacker News",
+      "source": "HackerNews",
+      "category": "AI Tools",
+      "badge": "Free"
+    },
+    {
+      "name": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to",
+      "url": "https://agentjam.com",
+      "description": "55 points on Hacker News",
+      "source": "HackerNews",
+      "category": "AI Tools",
+      "badge": "Free"
+    },
+    {
+      "name": "A logic puzzle game where you guide lasers with mirrors and",
+      "url": "https://lasergrid.app/?from=rd-hn2",
+      "description": "173 points on Hacker News",
       "source": "HackerNews",
       "category": "AI Tools",
       "badge": "Free"
