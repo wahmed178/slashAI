@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "quote": {
-    "text": "The truth is simple. If it was complicated, everyone would understand it.",
-    "author": "Walt Whitman"
+    "text": "Sometimes things become possible if we want them bad enough.",
+    "author": "T.S. Eliot"
   },
-  "advice": "Never run with scissors.",
+  "advice": "If it still itches after a week, go to the doctors.",
   "artwork": {
-    "title": "Les cigales et les fourmis (The Grasshoppers and the Ants), from the Volpini Suite",
-    "artist": "Paul Gauguin\nFrench, 1848-1903",
-    "imageId": "90a7e8a2-196c-f0eb-d79a-91955fd39ebf"
+    "title": "Seated Nude",
+    "artist": "Édouard Manet\nFrench, 1832-1883",
+    "imageId": "cf95a821-e48a-1d64-0375-47e7597fb197"
   }
 }
