@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-13T22:32:37.426Z",
+  "updated": "2026-12-15T03:08:34.758Z",
   "articles": [
     {
-      "title": "First steps on a new server",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "source": "HackerNews",
-      "score": 330,
-      "publishedAt": "2026-12-13"
+      "score": 1931,
+      "publishedAt": "2026-12-14"
     },
     {
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
       "source": "HackerNews",
-      "score": 266,
-      "publishedAt": "2026-12-13"
+      "score": 1125,
+      "publishedAt": "2026-12-14"
     },
     {
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
       "source": "HackerNews",
-      "score": 257,
-      "publishedAt": "2026-12-12"
+      "score": 440,
+      "publishedAt": "2026-12-14"
     },
     {
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
       "source": "HackerNews",
-      "score": 247,
-      "publishedAt": "2026-12-13"
+      "score": 349,
+      "publishedAt": "2026-12-14"
     },
     {
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "url": "https://gravitylinux.org/blog/m4-release/",
+      "title": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
       "source": "HackerNews",
-      "score": 213,
-      "publishedAt": "2026-12-13"
+      "score": 221,
+      "publishedAt": "2026-12-14"
     },
     {
-      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
       "source": "HackerNews",
-      "score": 154,
-      "publishedAt": "2026-12-10"
+      "score": 209,
+      "publishedAt": "2026-12-14"
     },
     {
-      "title": "Google Fi adds Verizon as a second 5G network",
-      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "source": "HackerNews",
-      "score": 109,
-      "publishedAt": "2026-12-13"
+      "score": 190,
+      "publishedAt": "2026-12-15"
     },
     {
-      "title": "Consider the Lobster (2004) [pdf]",
-      "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
       "source": "HackerNews",
-      "score": 81,
-      "publishedAt": "2026-12-13"
+      "score": 144,
+      "publishedAt": "2026-12-14"
     }
   ]
 }
