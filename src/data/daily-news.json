@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-16T02:46:31.138Z",
+  "updated": "2026-12-16T17:45:24.399Z",
   "articles": [
     {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
       "source": "HackerNews",
-      "score": 1821,
-      "publishedAt": "2026-12-15"
-    },
-    {
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "source": "HackerNews",
-      "score": 622,
-      "publishedAt": "2026-12-15"
-    },
-    {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "source": "HackerNews",
-      "score": 341,
-      "publishedAt": "2026-12-15"
-    },
-    {
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "source": "HackerNews",
-      "score": 337,
-      "publishedAt": "2026-12-15"
-    },
-    {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "source": "HackerNews",
-      "score": 324,
+      "score": 360,
       "publishedAt": "2026-12-16"
     },
     {
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "HackerNews",
-      "score": 216,
-      "publishedAt": "2026-12-15"
-    },
-    {
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "source": "HackerNews",
-      "score": 196,
+      "score": 280,
       "publishedAt": "2026-12-16"
     },
     {
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "source": "HackerNews",
-      "score": 87,
-      "publishedAt": "2026-12-15"
+      "score": 228,
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "source": "HackerNews",
+      "score": 213,
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "source": "HackerNews",
+      "score": 197,
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "source": "HackerNews",
+      "score": 158,
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "source": "HackerNews",
+      "score": 135,
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "HackerNews",
+      "score": 131,
+      "publishedAt": "2026-12-16"
     }
   ]
 }
