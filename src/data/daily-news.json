@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-15T03:08:34.758Z",
+  "updated": "2026-12-16T02:46:31.138Z",
   "articles": [
     {
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
       "source": "HackerNews",
-      "score": 1931,
-      "publishedAt": "2026-12-14"
-    },
-    {
-      "title": "Skydive",
-      "url": "https://openai.com/index/meet-skydive/",
-      "source": "HackerNews",
-      "score": 1125,
-      "publishedAt": "2026-12-14"
-    },
-    {
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "source": "HackerNews",
-      "score": 440,
-      "publishedAt": "2026-12-14"
-    },
-    {
-      "title": "No home",
-      "url": "https://ethanmarcotte.com/wrote/no-home/",
-      "source": "HackerNews",
-      "score": 349,
-      "publishedAt": "2026-12-14"
-    },
-    {
-      "title": "Technical Review at Oxide",
-      "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "source": "HackerNews",
-      "score": 221,
-      "publishedAt": "2026-12-14"
-    },
-    {
-      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-      "url": "https://github.com/ds-kimi/keytremor",
-      "source": "HackerNews",
-      "score": 209,
-      "publishedAt": "2026-12-14"
-    },
-    {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "source": "HackerNews",
-      "score": 190,
+      "score": 1821,
       "publishedAt": "2026-12-15"
     },
     {
-      "title": "Unauthorized access to the information system of France's Ministry of Finance",
-      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
       "source": "HackerNews",
-      "score": 144,
-      "publishedAt": "2026-12-14"
+      "score": 622,
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "HackerNews",
+      "score": 341,
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "source": "HackerNews",
+      "score": 337,
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "source": "HackerNews",
+      "score": 324,
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "HackerNews",
+      "score": 216,
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "source": "HackerNews",
+      "score": 196,
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "source": "HackerNews",
+      "score": 87,
+      "publishedAt": "2026-12-15"
     }
   ]
 }
