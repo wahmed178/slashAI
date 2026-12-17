@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-16T17:45:24.399Z",
+  "updated": "2026-12-17T13:57:11.470Z",
   "articles": [
     {
-      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "url": "https://cloud-lab-lovis.vercel.app",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
       "source": "HackerNews",
-      "score": 360,
+      "score": 3513,
       "publishedAt": "2026-12-16"
     },
     {
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
       "source": "HackerNews",
-      "score": 280,
+      "score": 1447,
       "publishedAt": "2026-12-16"
     },
     {
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
       "source": "HackerNews",
-      "score": 228,
+      "score": 594,
       "publishedAt": "2026-12-16"
     },
     {
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
       "source": "HackerNews",
-      "score": 213,
-      "publishedAt": "2026-12-16"
+      "score": 518,
+      "publishedAt": "2026-12-17"
     },
     {
-      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "source": "HackerNews",
+      "score": 244,
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "title": "2027 is prime year",
+      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
       "source": "HackerNews",
       "score": 197,
-      "publishedAt": "2026-12-16"
+      "publishedAt": "2026-12-13"
     },
     {
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
+      "title": "FreeBSD 15.2",
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
       "source": "HackerNews",
-      "score": 158,
-      "publishedAt": "2026-12-16"
+      "score": 173,
+      "publishedAt": "2026-12-15"
     },
     {
-      "title": "Decoupling the Unix Dynamic Linker from the C Library",
-      "url": "https://arxiv.org/abs/2612.23815",
+      "title": "Typography of Neon Genesis Evangelion (2019)",
+      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
       "source": "HackerNews",
-      "score": 135,
-      "publishedAt": "2026-12-16"
-    },
-    {
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "source": "HackerNews",
-      "score": 131,
-      "publishedAt": "2026-12-16"
+      "score": 134,
+      "publishedAt": "2026-12-12"
     }
   ]
 }
