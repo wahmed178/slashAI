@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-17T13:57:11.470Z",
+  "updated": "2026-12-18T13:36:22.696Z",
   "articles": [
     {
-      "title": "The end of Anna's Archive",
-      "url": "https://annas-archive.gl/",
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
       "source": "HackerNews",
-      "score": 3513,
-      "publishedAt": "2026-12-16"
-    },
-    {
-      "title": "Own Your Phone",
-      "url": "https://www.ownyourphone.org/",
-      "source": "HackerNews",
-      "score": 1447,
-      "publishedAt": "2026-12-16"
-    },
-    {
-      "title": "Windscribe Is Leaving Canada",
-      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "source": "HackerNews",
-      "score": 594,
-      "publishedAt": "2026-12-16"
-    },
-    {
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "source": "HackerNews",
-      "score": 518,
+      "score": 1551,
       "publishedAt": "2026-12-17"
     },
     {
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
       "source": "HackerNews",
-      "score": 244,
+      "score": 1483,
       "publishedAt": "2026-12-17"
     },
     {
-      "title": "2027 is prime year",
-      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
       "source": "HackerNews",
-      "score": 197,
-      "publishedAt": "2026-12-13"
+      "score": 560,
+      "publishedAt": "2026-12-18"
     },
     {
-      "title": "FreeBSD 15.2",
-      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
       "source": "HackerNews",
-      "score": 173,
-      "publishedAt": "2026-12-15"
+      "score": 375,
+      "publishedAt": "2026-12-18"
     },
     {
-      "title": "Typography of Neon Genesis Evangelion (2019)",
-      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+      "title": "Show HN: Everything Is Shit Now",
+      "url": "https://enshittification.peng.ly/",
       "source": "HackerNews",
-      "score": 134,
-      "publishedAt": "2026-12-12"
+      "score": 242,
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "title": "IP address retention by ISPs approved in Germany",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "source": "HackerNews",
+      "score": 213,
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "HackerNews",
+      "score": 186,
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "HackerNews",
+      "score": 168,
+      "publishedAt": "2026-12-18"
     }
   ]
 }
