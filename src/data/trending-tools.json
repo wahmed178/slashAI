@@ -1,99 +1,83 @@
 {
-  "updated": "2026-12-14",
-  "week": "2026-W50",
+  "updated": "2026-12-21",
+  "week": "2026-W51",
   "items": [
     {
-      "name": "PixVerse V7",
-      "url": "https://www.producthunt.com/products/pixverse",
-      "description": "A flagship AI video model for fast, precise production Discussion | Link",
+      "name": "Lomra",
+      "url": "https://www.producthunt.com/products/lomra",
+      "description": "Local-first AI canvas for image, video, and 3D workflows Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Oey! by VoiceTaking",
-      "url": "https://www.producthunt.com/products/voicetaking",
-      "description": "Meeting notes with AI buddies, plus a one-line journal Discussion | Link",
+      "name": "CodeRabbit Secure",
+      "url": "https://www.producthunt.com/products/coderabbit",
+      "description": "Agentic security to fix hidden risks in your code Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Lumier",
-      "url": "https://www.producthunt.com/products/lumier",
-      "description": "Agentic Video Studio to Create and Edit studio-quality video Discussion | Link",
+      "name": "Boski",
+      "url": "https://www.producthunt.com/products/boski",
+      "description": "Text a shopper that buys, tracks and handles your returns Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Instinct app",
-      "url": "https://www.producthunt.com/products/instinct-3",
-      "description": "Message-first personal AI agent, now with its own app Discussion | Link",
+      "name": "Koji",
+      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+      "description": "Talk to 100 customers this week without booking one call Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Alrighty",
-      "url": "https://www.producthunt.com/products/alrighty",
-      "description": "A 10x better email experience Discussion | Link",
+      "name": "Tembo Bots",
+      "url": "https://www.producthunt.com/products/tembo-bots",
+      "description": "Hire AI teammates that own whole jobs, like QA or on-call Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Arcjet",
-      "url": "https://www.producthunt.com/products/arcjet",
-      "description": "One set of rules for every AI agent your company runs Discussion | Link",
+      "name": "Elyx",
+      "url": "https://www.producthunt.com/products/elyx-2",
+      "description": "Design in your repo, by hand or with any AI agent Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Enio",
-      "url": "https://www.producthunt.com/products/enio",
-      "description": "A local AI agent that does things on your computer Discussion | Link",
+      "name": "Suno Spin",
+      "url": "https://www.producthunt.com/products/suno",
+      "description": "Slide on any ingredient of your song to reshape it live Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "own.page 2.0",
-      "url": "https://www.producthunt.com/products/own-page",
-      "description": "Paste one link. AI builds your bento link in bio Discussion | Link",
+      "name": "Gemini Helium",
+      "url": "https://www.producthunt.com/products/google",
+      "description": "Faster AI for everyday tasks and parallel agents Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "A.I. may threaten vital tool for digital security, NSA fears",
-      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
-      "description": "58 points on Hacker News",
+      "name": "Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://whiteboard.build/",
+      "description": "68 points on Hacker News",
       "source": "HackerNews",
       "category": "AI Tools",
       "badge": "Free"
     },
     {
-      "name": "Hacker News Power Tools",
-      "url": "https://veeragoni.github.io/hackernews-powertools/",
-      "description": "41 points on Hacker News",
-      "source": "HackerNews",
-      "category": "AI Tools",
-      "badge": "Free"
-    },
-    {
-      "name": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to",
-      "url": "https://agentjam.com",
-      "description": "55 points on Hacker News",
-      "source": "HackerNews",
-      "category": "AI Tools",
-      "badge": "Free"
-    },
-    {
-      "name": "A logic puzzle game where you guide lasers with mirrors and",
-      "url": "https://lasergrid.app/?from=rd-hn2",
-      "description": "173 points on Hacker News",
+      "name": "Google releases an open-source tool that reduces coding agen",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "description": "115 points on Hacker News",
       "source": "HackerNews",
       "category": "AI Tools",
       "badge": "Free"
