@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-20T13:01:11.497Z",
+  "updated": "2026-12-21T16:34:30.060Z",
   "articles": [
     {
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "title": "Anthropic Wants to End Humanity's Good Fortunes",
+      "url": "https://simmsreeve.com/blog/lucky/",
       "source": "HackerNews",
-      "score": 367,
-      "publishedAt": "2026-12-19"
+      "score": 441,
+      "publishedAt": "2026-12-21"
     },
     {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
       "source": "HackerNews",
-      "score": 296,
-      "publishedAt": "2026-12-20"
+      "score": 304,
+      "publishedAt": "2026-12-21"
     },
     {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
       "source": "HackerNews",
-      "score": 245,
-      "publishedAt": "2026-12-20"
+      "score": 178,
+      "publishedAt": "2026-12-21"
     },
     {
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
       "source": "HackerNews",
-      "score": 106,
-      "publishedAt": "2026-12-20"
+      "score": 152,
+      "publishedAt": "2026-12-21"
     },
     {
-      "title": "We Still Need to Memorise",
-      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "url": "https://actionmeshv2.rsabathier.com/",
       "source": "HackerNews",
-      "score": 74,
-      "publishedAt": "2026-12-18"
+      "score": 101,
+      "publishedAt": "2026-12-21"
     },
     {
-      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-      "url": "https://github.com/jordanful/supergif",
+      "title": "Darktable 5.8.0 Released",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
       "source": "HackerNews",
-      "score": 74,
-      "publishedAt": "2026-12-18"
+      "score": 95,
+      "publishedAt": "2026-12-21"
     },
     {
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
+      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
       "source": "HackerNews",
-      "score": 69,
-      "publishedAt": "2026-12-20"
+      "score": 94,
+      "publishedAt": "2026-12-21"
     },
     {
-      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "title": "The Anti-Singularity",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
       "source": "HackerNews",
-      "score": 55,
-      "publishedAt": "2026-12-20"
+      "score": 73,
+      "publishedAt": "2026-12-21"
     }
   ]
 }
