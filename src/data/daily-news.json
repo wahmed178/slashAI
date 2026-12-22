@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-21T16:34:30.060Z",
+  "updated": "2026-12-22T14:46:01.293Z",
   "articles": [
     {
-      "title": "Anthropic Wants to End Humanity's Good Fortunes",
-      "url": "https://simmsreeve.com/blog/lucky/",
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "source": "HackerNews",
-      "score": 441,
+      "score": 2480,
       "publishedAt": "2026-12-21"
     },
     {
-      "title": "Working on Servo and improving the web platform for everyone",
-      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "source": "HackerNews",
-      "score": 304,
+      "score": 1168,
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "HackerNews",
+      "score": 932,
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": "HackerNews",
+      "score": 770,
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "source": "HackerNews",
+      "score": 173,
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "title": "Simulated Violin",
+      "url": "https://www.virtu.is/p/simulated-violin",
+      "source": "HackerNews",
+      "score": 107,
       "publishedAt": "2026-12-21"
     },
     {
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
       "source": "HackerNews",
-      "score": 178,
-      "publishedAt": "2026-12-21"
+      "score": 88,
+      "publishedAt": "2026-12-22"
     },
     {
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
       "source": "HackerNews",
-      "score": 152,
-      "publishedAt": "2026-12-21"
-    },
-    {
-      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-      "url": "https://actionmeshv2.rsabathier.com/",
-      "source": "HackerNews",
-      "score": 101,
-      "publishedAt": "2026-12-21"
-    },
-    {
-      "title": "Darktable 5.8.0 Released",
-      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-      "source": "HackerNews",
-      "score": 95,
-      "publishedAt": "2026-12-21"
-    },
-    {
-      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
-      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "source": "HackerNews",
-      "score": 94,
-      "publishedAt": "2026-12-21"
-    },
-    {
-      "title": "The Anti-Singularity",
-      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-      "source": "HackerNews",
-      "score": 73,
-      "publishedAt": "2026-12-21"
+      "score": 60,
+      "publishedAt": "2026-12-22"
     }
   ]
 }
