@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-22T14:46:01.293Z",
+  "updated": "2026-12-23T14:37:40.706Z",
   "articles": [
     {
-      "title": "\"I can't give you that tokenizer\"",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
       "source": "HackerNews",
-      "score": 2480,
-      "publishedAt": "2026-12-21"
-    },
-    {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "source": "HackerNews",
-      "score": 1168,
+      "score": 385,
       "publishedAt": "2026-12-22"
     },
     {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "source": "HackerNews",
-      "score": 932,
-      "publishedAt": "2026-12-22"
+      "score": 283,
+      "publishedAt": "2026-12-23"
     },
     {
-      "title": "Kimi K3.2 Flash",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
       "source": "HackerNews",
-      "score": 770,
-      "publishedAt": "2026-12-22"
+      "score": 279,
+      "publishedAt": "2026-12-23"
     },
     {
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "title": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
       "source": "HackerNews",
-      "score": 173,
-      "publishedAt": "2026-12-22"
+      "score": 192,
+      "publishedAt": "2026-12-23"
     },
     {
-      "title": "Simulated Violin",
-      "url": "https://www.virtu.is/p/simulated-violin",
+      "title": "Microsoft's 1.4B Buildings",
+      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
       "source": "HackerNews",
-      "score": 107,
-      "publishedAt": "2026-12-21"
+      "score": 129,
+      "publishedAt": "2026-12-23"
     },
     {
-      "title": "Linux on Apple Silicon M1-M6",
-      "url": "https://aurorasilicon.org/",
+      "title": "Using GitHub from IPv6-only hosts",
+      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
       "source": "HackerNews",
-      "score": 88,
-      "publishedAt": "2026-12-22"
+      "score": 119,
+      "publishedAt": "2026-12-23"
     },
     {
-      "title": "Endometriosis: A Cancer-Like Phenomenon",
-      "url": "https://www.intechopen.com/chapters/1241764",
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
       "source": "HackerNews",
-      "score": 60,
-      "publishedAt": "2026-12-22"
+      "score": 114,
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "source": "HackerNews",
+      "score": 67,
+      "publishedAt": "2026-12-23"
     }
   ]
 }
