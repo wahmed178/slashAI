@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-23T14:37:40.706Z",
+  "updated": "2026-12-24T14:37:00.354Z",
   "articles": [
     {
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "url": "https://mistral.ai/pricing/",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
       "source": "HackerNews",
-      "score": 385,
-      "publishedAt": "2026-12-22"
-    },
-    {
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "source": "HackerNews",
-      "score": 283,
+      "score": 1206,
       "publishedAt": "2026-12-23"
     },
     {
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
       "source": "HackerNews",
-      "score": 279,
-      "publishedAt": "2026-12-23"
+      "score": 634,
+      "publishedAt": "2026-12-24"
     },
     {
-      "title": "Baldur's Gate II",
-      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
       "source": "HackerNews",
-      "score": 192,
-      "publishedAt": "2026-12-23"
+      "score": 517,
+      "publishedAt": "2026-12-24"
     },
     {
-      "title": "Microsoft's 1.4B Buildings",
-      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "source": "HackerNews",
-      "score": 129,
-      "publishedAt": "2026-12-23"
+      "score": 410,
+      "publishedAt": "2026-12-24"
     },
     {
-      "title": "Using GitHub from IPv6-only hosts",
-      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "title": "Meta Glasses Banned in the Netherlands",
+      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
       "source": "HackerNews",
-      "score": 119,
-      "publishedAt": "2026-12-23"
+      "score": 357,
+      "publishedAt": "2026-12-24"
     },
     {
-      "title": "Undocumented Hacker News Features",
-      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
       "source": "HackerNews",
-      "score": 114,
-      "publishedAt": "2026-12-23"
+      "score": 152,
+      "publishedAt": "2026-12-24"
     },
     {
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "title": "Sale of Meta glasses banned in the Netherlands",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
       "source": "HackerNews",
-      "score": 67,
-      "publishedAt": "2026-12-23"
+      "score": 107,
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "source": "HackerNews",
+      "score": 90,
+      "publishedAt": "2026-12-24"
     }
   ]
 }
