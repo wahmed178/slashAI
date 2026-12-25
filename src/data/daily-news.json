@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-24T14:37:00.354Z",
+  "updated": "2026-12-25T14:29:37.310Z",
   "articles": [
     {
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "HackerNews",
-      "score": 1206,
+      "score": 1748,
       "publishedAt": "2026-12-23"
     },
     {
-      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
       "source": "HackerNews",
-      "score": 634,
+      "score": 1252,
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "source": "HackerNews",
+      "score": 1041,
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "source": "HackerNews",
+      "score": 627,
       "publishedAt": "2026-12-24"
     },
     {
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
       "source": "HackerNews",
-      "score": 517,
-      "publishedAt": "2026-12-24"
+      "score": 213,
+      "publishedAt": "2026-12-25"
     },
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "title": "The Grug Brained Developer",
+      "url": "https://grugbrain.dev/",
       "source": "HackerNews",
-      "score": 410,
-      "publishedAt": "2026-12-24"
+      "score": 85,
+      "publishedAt": "2026-12-25"
     },
     {
-      "title": "Meta Glasses Banned in the Netherlands",
-      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "title": "Ruby 4.1.0 Released",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
       "source": "HackerNews",
-      "score": 357,
-      "publishedAt": "2026-12-24"
+      "score": 83,
+      "publishedAt": "2026-12-25"
     },
     {
-      "title": "Samsung moves SmartThings API access behind paywall",
-      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
       "source": "HackerNews",
-      "score": 152,
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "title": "Sale of Meta glasses banned in the Netherlands",
-      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-      "source": "HackerNews",
-      "score": 107,
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "source": "HackerNews",
-      "score": 90,
-      "publishedAt": "2026-12-24"
+      "score": 66,
+      "publishedAt": "2026-12-25"
     }
   ]
 }
