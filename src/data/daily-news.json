@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-25T14:29:37.310Z",
+  "updated": "2026-12-26T13:56:34.968Z",
   "articles": [
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
       "source": "HackerNews",
-      "score": 1748,
-      "publishedAt": "2026-12-23"
-    },
-    {
-      "title": "Getting Started with Open Models",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "source": "HackerNews",
-      "score": 1252,
-      "publishedAt": "2026-12-21"
-    },
-    {
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "source": "HackerNews",
-      "score": 1041,
+      "score": 1264,
       "publishedAt": "2026-12-25"
     },
     {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
       "source": "HackerNews",
-      "score": 627,
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "source": "HackerNews",
-      "score": 213,
+      "score": 624,
       "publishedAt": "2026-12-25"
     },
     {
-      "title": "The Grug Brained Developer",
-      "url": "https://grugbrain.dev/",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
       "source": "HackerNews",
-      "score": 85,
+      "score": 396,
       "publishedAt": "2026-12-25"
     },
     {
-      "title": "Ruby 4.1.0 Released",
-      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
       "source": "HackerNews",
-      "score": 83,
+      "score": 294,
       "publishedAt": "2026-12-25"
     },
     {
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
       "source": "HackerNews",
-      "score": 66,
+      "score": 194,
       "publishedAt": "2026-12-25"
+    },
+    {
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "source": "HackerNews",
+      "score": 115,
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "source": "HackerNews",
+      "score": 107,
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "title": "Happy Eyeballs v3 in Firefox",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "source": "HackerNews",
+      "score": 102,
+      "publishedAt": "2026-12-26"
     }
   ]
 }
