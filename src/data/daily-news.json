@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-26T13:56:34.968Z",
+  "updated": "2026-12-27T14:10:59.375Z",
   "articles": [
     {
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "source": "HackerNews",
-      "score": 1264,
-      "publishedAt": "2026-12-25"
-    },
-    {
-      "title": "End of an Era",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "source": "HackerNews",
-      "score": 624,
-      "publishedAt": "2026-12-25"
-    },
-    {
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "source": "HackerNews",
-      "score": 396,
-      "publishedAt": "2026-12-25"
-    },
-    {
-      "title": "A proposal for a new KDE design system",
-      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "source": "HackerNews",
-      "score": 294,
-      "publishedAt": "2026-12-25"
-    },
-    {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "source": "HackerNews",
-      "score": 194,
-      "publishedAt": "2026-12-25"
-    },
-    {
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "source": "HackerNews",
-      "score": 115,
+      "score": 415,
       "publishedAt": "2026-12-26"
     },
     {
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
       "source": "HackerNews",
-      "score": 107,
-      "publishedAt": "2026-12-26"
+      "score": 227,
+      "publishedAt": "2026-12-27"
     },
     {
-      "title": "Happy Eyeballs v3 in Firefox",
-      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
       "source": "HackerNews",
-      "score": 102,
-      "publishedAt": "2026-12-26"
+      "score": 183,
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "source": "HackerNews",
+      "score": 178,
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "source": "HackerNews",
+      "score": 163,
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "source": "HackerNews",
+      "score": 136,
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "title": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "source": "HackerNews",
+      "score": 86,
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "title": "\"Goodbye, World \" A funeral for coding",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "source": "HackerNews",
+      "score": 53,
+      "publishedAt": "2026-12-27"
     }
   ]
 }
