@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "quote": {
-    "text": "Your worth consists in what you are and not in what you have.",
-    "author": "Thomas Edison"
+    "text": "Yesterday is the past, tomorrow is the future, today is a gift - that's why it's called the present.",
+    "author": "George Bernard Shaw"
   },
-  "advice": "If you don't like the opinion you've been given, get another one.",
+  "advice": "A common regret in life is wishing one had the courage to be ones true self.",
   "artwork": {
-    "title": "Polynesian Woman with Children",
-    "artist": "Paul Gauguin (French, 1848–1903)",
-    "imageId": "cc5cdb81-14cf-27e9-eda8-94c08244ebaa"
+    "title": "A Fisherman Drinking Beside His Canoe",
+    "artist": "Paul Gauguin\nFrench, 1848-1903",
+    "imageId": "d933ac8c-0531-f8f5-4acb-1c729ad29dca"
   }
 }
