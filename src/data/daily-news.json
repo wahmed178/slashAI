@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-27T14:10:59.375Z",
+  "updated": "2026-12-28T17:28:11.706Z",
   "articles": [
     {
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "source": "HackerNews",
-      "score": 415,
-      "publishedAt": "2026-12-26"
+      "score": 940,
+      "publishedAt": "2026-12-28"
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
       "source": "HackerNews",
-      "score": 227,
-      "publishedAt": "2026-12-27"
+      "score": 695,
+      "publishedAt": "2026-12-28"
     },
     {
-      "title": "Dav1d 1.6.0 Concorde",
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
       "source": "HackerNews",
-      "score": 183,
-      "publishedAt": "2026-12-27"
+      "score": 331,
+      "publishedAt": "2026-12-28"
     },
     {
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "url": "https://eprint.iacr.org/2026/3595",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
       "source": "HackerNews",
-      "score": 178,
-      "publishedAt": "2026-12-27"
+      "score": 140,
+      "publishedAt": "2026-12-28"
     },
     {
-      "title": "Asahi Linux Progress Linux 7.4",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "title": "Magic the Gathering and D&D staff have unionized",
+      "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
       "source": "HackerNews",
-      "score": 163,
-      "publishedAt": "2026-12-27"
+      "score": 133,
+      "publishedAt": "2026-12-28"
     },
     {
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
       "source": "HackerNews",
-      "score": 136,
-      "publishedAt": "2026-12-27"
-    },
-    {
-      "title": "I spent 4 days trying to fake a human mouse",
-      "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "source": "HackerNews",
-      "score": 86,
+      "score": 79,
       "publishedAt": "2026-12-24"
     },
     {
-      "title": "\"Goodbye, World \" A funeral for coding",
-      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
       "source": "HackerNews",
-      "score": 53,
-      "publishedAt": "2026-12-27"
+      "score": 58,
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "title": "QBasically",
+      "url": "https://www.qbasically.com/",
+      "source": "HackerNews",
+      "score": 58,
+      "publishedAt": "2026-12-28"
     }
   ]
 }
