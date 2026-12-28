@@ -1,83 +1,83 @@
 {
-  "updated": "2026-12-21",
-  "week": "2026-W51",
+  "updated": "2026-12-28",
+  "week": "2026-W52",
   "items": [
     {
-      "name": "Lomra",
-      "url": "https://www.producthunt.com/products/lomra",
-      "description": "Local-first AI canvas for image, video, and 3D workflows Discussion | Link",
+      "name": "Grind",
+      "url": "https://www.producthunt.com/products/grind-4",
+      "description": "A macOS app for managing your beats and loops Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "CodeRabbit Secure",
-      "url": "https://www.producthunt.com/products/coderabbit",
-      "description": "Agentic security to fix hidden risks in your code Discussion | Link",
+      "name": "NotClass",
+      "url": "https://www.producthunt.com/products/notclass",
+      "description": "A whiteboard with an AI teacher that won’t think for you Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Boski",
-      "url": "https://www.producthunt.com/products/boski",
-      "description": "Text a shopper that buys, tracks and handles your returns Discussion | Link",
+      "name": "World Model for Agentic Commerce",
+      "url": "https://www.producthunt.com/products/gordon-world-model",
+      "description": "Stress-test your store checkout with AI agents before launch Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Koji",
-      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
-      "description": "Talk to 100 customers this week without booking one call Discussion | Link",
+      "name": "Willow Notetaker for iOS",
+      "url": "https://www.producthunt.com/products/willow-voice",
+      "description": "Meeting notes you can take with you Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Tembo Bots",
-      "url": "https://www.producthunt.com/products/tembo-bots",
-      "description": "Hire AI teammates that own whole jobs, like QA or on-call Discussion | Link",
+      "name": "Claude Cross-Project Messaging",
+      "url": "https://www.producthunt.com/products/claude",
+      "description": "Let your Claude projects talk to each other Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Elyx",
-      "url": "https://www.producthunt.com/products/elyx-2",
-      "description": "Design in your repo, by hand or with any AI agent Discussion | Link",
+      "name": "AIWriteBook",
+      "url": "https://www.producthunt.com/products/aiwritebook",
+      "description": "Write, edit, format and distribute books in your voice Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Suno Spin",
-      "url": "https://www.producthunt.com/products/suno",
-      "description": "Slide on any ingredient of your song to reshape it live Discussion | Link",
+      "name": "Conjuro",
+      "url": "https://www.producthunt.com/products/conjuro",
+      "description": "Client calls to tasks to invoices, nothing goes unbilled Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Gemini Helium",
-      "url": "https://www.producthunt.com/products/google",
-      "description": "Faster AI for everyday tasks and parallel agents Discussion | Link",
+      "name": "ZigZag",
+      "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+      "description": "Modern tools for machine embroidery Discussion | Link",
       "source": "ProductHunt",
       "category": "AI Tools",
       "badge": "Free Tier"
     },
     {
-      "name": "Whiteboard (YC W26) – code review for the 10k-line PR",
-      "url": "https://whiteboard.build/",
-      "description": "68 points on Hacker News",
+      "name": "AI Is an Anti-Tool",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "description": "60 points on Hacker News",
       "source": "HackerNews",
       "category": "AI Tools",
       "badge": "Free"
     },
     {
-      "name": "Google releases an open-source tool that reduces coding agen",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "description": "115 points on Hacker News",
+      "name": "Endless focus music mixed with voices from Apollo 11 Mission",
+      "url": "https://apollo.rokas.dev/",
+      "description": "77 points on Hacker News",
       "source": "HackerNews",
       "category": "AI Tools",
       "badge": "Free"
