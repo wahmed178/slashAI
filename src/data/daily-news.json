@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-28T17:28:11.706Z",
+  "updated": "2026-12-29T15:35:35.685Z",
   "articles": [
     {
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "source": "HackerNews",
-      "score": 940,
-      "publishedAt": "2026-12-28"
+      "score": 945,
+      "publishedAt": "2026-12-29"
     },
     {
-      "title": "Writing Leads to Thinking",
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "source": "HackerNews",
-      "score": 695,
-      "publishedAt": "2026-12-28"
+      "score": 395,
+      "publishedAt": "2026-12-29"
     },
     {
-      "title": "OpenSSH 10.7",
-      "url": "https://www.openssh.org/releasenotes.html",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "source": "HackerNews",
-      "score": 331,
-      "publishedAt": "2026-12-28"
+      "score": 369,
+      "publishedAt": "2026-12-29"
     },
     {
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "source": "HackerNews",
-      "score": 140,
-      "publishedAt": "2026-12-28"
+      "score": 330,
+      "publishedAt": "2026-12-29"
     },
     {
-      "title": "Magic the Gathering and D&D staff have unionized",
-      "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
       "source": "HackerNews",
-      "score": 133,
-      "publishedAt": "2026-12-28"
+      "score": 176,
+      "publishedAt": "2026-12-29"
     },
     {
-      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "url": "https://github.com/constantterm/gln/tree/main",
       "source": "HackerNews",
-      "score": 79,
-      "publishedAt": "2026-12-24"
+      "score": 96,
+      "publishedAt": "2026-12-29"
     },
     {
-      "title": "Claymation with Three.js",
-      "url": "https://github.com/fournarin/claymation",
+      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
       "source": "HackerNews",
-      "score": 58,
-      "publishedAt": "2026-12-28"
+      "score": 86,
+      "publishedAt": "2026-12-26"
     },
     {
-      "title": "QBasically",
-      "url": "https://www.qbasically.com/",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "source": "HackerNews",
-      "score": 58,
-      "publishedAt": "2026-12-28"
+      "score": 74,
+      "publishedAt": "2026-12-29"
     }
   ]
 }
