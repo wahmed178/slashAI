@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-29T15:35:35.685Z",
+  "updated": "2026-12-30T14:51:43.625Z",
   "articles": [
     {
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "source": "HackerNews",
-      "score": 945,
+      "score": 1249,
       "publishedAt": "2026-12-29"
     },
     {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "source": "HackerNews",
-      "score": 395,
+      "score": 887,
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "source": "HackerNews",
+      "score": 826,
       "publishedAt": "2026-12-29"
     },
     {
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
       "source": "HackerNews",
-      "score": 369,
+      "score": 326,
       "publishedAt": "2026-12-29"
     },
     {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
       "source": "HackerNews",
-      "score": 330,
-      "publishedAt": "2026-12-29"
+      "score": 199,
+      "publishedAt": "2026-12-30"
     },
     {
-      "title": "Those times the US military tried to shoot down the planet Venus",
-      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
       "source": "HackerNews",
-      "score": 176,
-      "publishedAt": "2026-12-29"
+      "score": 169,
+      "publishedAt": "2026-12-30"
     },
     {
-      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-      "url": "https://github.com/constantterm/gln/tree/main",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
       "source": "HackerNews",
-      "score": 96,
-      "publishedAt": "2026-12-29"
+      "score": 130,
+      "publishedAt": "2026-12-30"
     },
     {
-      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "title": "Why is it so hard to buy things that work? (2022)",
+      "url": "https://danluu.com/nothing-works/",
       "source": "HackerNews",
-      "score": 86,
-      "publishedAt": "2026-12-26"
-    },
-    {
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "source": "HackerNews",
-      "score": 74,
+      "score": 99,
       "publishedAt": "2026-12-29"
     }
   ]
