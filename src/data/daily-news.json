@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-30T14:51:43.625Z",
+  "updated": "2026-12-31T15:01:50.138Z",
   "articles": [
     {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
       "source": "HackerNews",
-      "score": 1249,
-      "publishedAt": "2026-12-29"
-    },
-    {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "source": "HackerNews",
-      "score": 887,
+      "score": 1241,
       "publishedAt": "2026-12-30"
     },
     {
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "source": "HackerNews",
-      "score": 826,
-      "publishedAt": "2026-12-29"
+      "score": 851,
+      "publishedAt": "2026-12-31"
     },
     {
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
       "source": "HackerNews",
-      "score": 326,
-      "publishedAt": "2026-12-29"
-    },
-    {
-      "title": "Beating Neural Nets with Code",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-      "source": "HackerNews",
-      "score": 199,
+      "score": 645,
       "publishedAt": "2026-12-30"
     },
     {
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
       "source": "HackerNews",
-      "score": 169,
-      "publishedAt": "2026-12-30"
+      "score": 149,
+      "publishedAt": "2026-12-31"
     },
     {
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "url": "https://arxiv.org/abs/2612.42643",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
       "source": "HackerNews",
-      "score": 130,
-      "publishedAt": "2026-12-30"
+      "score": 144,
+      "publishedAt": "2026-12-31"
     },
     {
-      "title": "Why is it so hard to buy things that work? (2022)",
-      "url": "https://danluu.com/nothing-works/",
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://github.com/sunmodza/picgrep",
       "source": "HackerNews",
-      "score": 99,
-      "publishedAt": "2026-12-29"
+      "score": 114,
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "title": "ARTEX attacks and how to stop them",
+      "url": "https://stopartex.com/ttps",
+      "source": "HackerNews",
+      "score": 101,
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "source": "HackerNews",
+      "score": 92,
+      "publishedAt": "2026-12-31"
     }
   ]
 }
