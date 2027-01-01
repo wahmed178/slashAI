@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "quote": {
-    "text": "One small positive thought can change your whole day.",
-    "author": "Zig Ziglar"
+    "text": "Discipline yourself, and others won't need to.",
+    "author": "John Wooden"
   },
-  "advice": "Put a piece of kitchen roll in with your bag of leaves to make them last longer.",
+  "advice": "Drink a glass of water before meals.",
   "artwork": {
-    "title": "Sample",
-    "artist": "Designed by Anni Albers (American, born Germany, 1899–1994)\nNew Haven, Connecticut, United States",
-    "imageId": "ac2d2d43-ba81-b10f-7823-465adcc1fd9c"
+    "title": "Mr. Demos",
+    "artist": "Andy Warhol\nAmerican, 1928–1987",
+    "imageId": "db12b697-036d-b295-61f6-b1433275cba0"
   }
 }
