@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-31T15:01:50.138Z",
+  "updated": "2027-01-01T15:32:57.488Z",
   "articles": [
     {
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
       "source": "HackerNews",
-      "score": 1241,
+      "score": 963,
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "source": "HackerNews",
+      "score": 836,
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "source": "HackerNews",
+      "score": 800,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "source": "HackerNews",
+      "score": 379,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "source": "HackerNews",
+      "score": 305,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "source": "HackerNews",
+      "score": 211,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "source": "HackerNews",
+      "score": 132,
       "publishedAt": "2026-12-30"
     },
     {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "How not to release historic source code (2024)",
+      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
       "source": "HackerNews",
-      "score": 851,
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "title": "Cryptographic Algorithm Transitions",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "source": "HackerNews",
-      "score": 645,
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "source": "HackerNews",
-      "score": 149,
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "title": "I just stole $960 from the lemmy.1095.me spambots",
-      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-      "source": "HackerNews",
-      "score": 144,
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-      "url": "https://github.com/sunmodza/picgrep",
-      "source": "HackerNews",
-      "score": 114,
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "title": "ARTEX attacks and how to stop them",
-      "url": "https://stopartex.com/ttps",
-      "source": "HackerNews",
-      "score": 101,
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "title": "Performance Prompts",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "source": "HackerNews",
-      "score": 92,
-      "publishedAt": "2026-12-31"
+      "score": 56,
+      "publishedAt": "2027-01-01"
     }
   ]
 }
