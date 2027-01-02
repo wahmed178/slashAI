@@ -1,13 +1,13 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "quote": {
-    "text": "Discipline yourself, and others won't need to.",
-    "author": "John Wooden"
+    "text": "Keep smiling, because life is a beautiful thing and there's so much to smile about.",
+    "author": "Marilyn Monroe"
   },
-  "advice": "Drink a glass of water before meals.",
+  "advice": "Don't judge a book by its cover, unless it has a synopsis on the back.",
   "artwork": {
-    "title": "Mr. Demos",
-    "artist": "Andy Warhol\nAmerican, 1928–1987",
-    "imageId": "db12b697-036d-b295-61f6-b1433275cba0"
+    "title": "Holy Family with Angels",
+    "artist": "Giovanni Battista Beinaschi (Italian, 1636-1688)\nafter Giovanni Domenico Cerrini (Italian, 1609-1681)",
+    "imageId": "f0bb12df-4ce4-7b42-da7a-eae531990b16"
   }
 }
